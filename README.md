@@ -52,6 +52,18 @@ Agora é hora de instalar as depêndencias com o comando:
 uv sync
 ```
 
+## Variáveis de ambiente
+
+Antes de executar o bot, crie um arquivo `.env` na raiz do projeto com as variáveis necessárias.
+
+Exemplo:
+
+```env
+TOKEN=seu_token_do_discord
+```
+
+Sem a variável `TOKEN`, o bot não inicia.
+
 ## Execução
 
 Após ter configurado o projeto e ter aguardado a instalação das dependencias de desenvolvimento, execute o comando:
